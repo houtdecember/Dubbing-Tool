@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Env
+.env
+
+# Node
+node_modules/
+dist/
+
+# Generated media
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/output/*
+!backend/output/.gitkeep
+backend/temp/*
+!backend/temp/.gitkeep
+
+# OS
+.DS_Store

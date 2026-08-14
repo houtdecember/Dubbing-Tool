@@ -1,0 +1,28 @@
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9
+python-dotenv==1.0.1
+pydantic>=2.7.4
+
+# Speech recognition (Chinese ASR)
+# Not pinned to an exact patch version: older faster-whisper releases (e.g. 1.0.3)
+# require av==11.*, a version PyPI no longer has Windows wheels for, which forces
+# a from-source build requiring a C++ compiler. >=1.1.0 depends on a modern av
+# release that has prebuilt wheels for current Python versions.
+faster-whisper>=1.1.0
+
+# Translation
+google-generativeai==0.7.2
+
+# Text-to-speech (Khmer voices)
+edge-tts==6.1.12
+
+# Audio processing
+pydub==0.25.1
+
+# Video processing (used for optional extra editing; core muxing uses ffmpeg directly)
+moviepy==1.0.3
+
+# SRT parsing helper library (utils.py implements its own parser too, kept
+# as a fallback / for compatibility if you want to swap implementations)
+srt==3.5.3
